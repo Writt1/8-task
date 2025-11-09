@@ -1,0 +1,156 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #333;
+}
+
+header {
+    background: #2b3c55;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    width: 80%;
+    margin: 20px auto;
+}
+
+.actions {
+    margin: 15px 0;
+}
+
+.actions button, .back-button {
+    margin-right: 10px;
+    padding: 8px 15px;
+    background: #3370ff;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.back-button-view {
+    margin: auto;
+    padding: 8px 15px;
+    background: #2b3c55;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.back-button {
+    background: #2b3c55;
+}
+
+.back-button a, .back-button-view a {
+    color: #fff;
+    text-decoration: none;
+}
+
+a.folder {
+    color: black;
+    text-decoration: none;
+}
+
+a.folder:hover {
+    cursor: pointer;
+}
+
+a.folder:visited {
+    color: black;
+}
+
+.actions button:hover {
+    background: #2656d8;
+}
+
+.file-list table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.file-list th {
+    background: #e2e8f0;
+    text-align: left;
+    padding: 12px;
+    font-size: 14px;
+}
+
+.file-list td {
+    border-top: 1px solid #dce3ec;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.file-list tr:hover {
+    background: #f9fafc;
+}
+
+.delete {
+    background: #e04444;
+}
+
+.delete:hover {
+    background: #b83030;
+}
+
+.breadcrumbs {
+    padding: 8px 0;
+    font-size: 14px;
+    color: #606975;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.viewer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.viewer img,
+.viewer video,
+.viewer audio,
+.viewer iframe,
+.viewer pre {
+    max-width: 80%;
+    max-height: 80vh;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 10px;
+    box-shadow: 0 0 6px rgba(0,0,0,0.15);
+    margin-top: 20px;
+}
+
+.viewer video,
+.viewer iframe {
+    width: 80%;
+}
+
+.viewer pre {
+    background: #fafafa;
+    text-align: left;
+    overflow: auto;
+    width: 80%;
+}
+
+
+footer {
+    text-align: center;
+    color: #777;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+
